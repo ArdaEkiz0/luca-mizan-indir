@@ -1,5 +1,6 @@
-# Luca Mizan Otomasyonu - tanitim sitesi
+# Luca Mizan Otomasyonu - eski tanitim sitesi (yonlendirme)
 
-Site: https://ardaekiz0.github.io/luca-mizan-indir/
-
-Indirme: https://github.com/ArdaEkiz0/luca-mizan-indir/releases/latest/download/LucaMizan-Kurulum.exe
+Bu adres artik kullanilmiyor. Luca Mizan Kontrol, Muhasebe Paketi'nin bir
+modulu olarak https://muhasebepaketi.com.tr/mizan.html adresinde satiliyor ve
+indiriliyor. Buradaki sayfalar o siteye yonlendirir (15 gunluk deneme ve eski
+lisans akisini anlatan metinler kaldirildi; deneme 25 Kas 2026'da kalkti).
