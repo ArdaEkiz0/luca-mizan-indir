@@ -1,2 +1,5 @@
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://ardaekiz0.github.io/luca-mizan-indir/sitemap.xml
